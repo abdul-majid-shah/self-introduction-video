@@ -10,8 +10,3 @@ This repository contains my self-introduction video, made as part of the interns
 - **Field of Study:** BS Statistics (Final Year)
 - **Interests:** Data Science, Game Development, Technology
 - **Hobbies:** Chess, Sudoku
-
-## Video
-
-<video src="Project.mp4" controls width="600"></video>
-
